@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Game Slot</title>
+    <link rel="stylesheet" href="./src/styles/index.css">
+    <script src="./src/scripts/scipt.js" type="module"></script>
+</head>
+
+<body>
+    <div class="game" data-js-game>
+        <header class="game__header">
+            <h1 class="game__title">Game Slot</h1>
+        </header>
+        <div class="game__body">
+            <div class="game__count" data-js-game-count>Balance:<span data-js-game-balance>1000</span></div>
+            <div class="game__screen" data-js-game-screen>
+                <div class="reel" data-js-game-reel>
+                    <div class="reel__strip" data-js-game-reel-strip></div>
+                </div>
+                <div class="reel" data-js-game-reel>
+                    <div class="reel__strip" data-js-game-reel-strip></div>
+                </div>
+                <div class="reel" data-js-game-reel>
+                    <div class="reel__strip" data-js-game-reel-strip></div>
+                </div>
+            </div>
+            <div class="game__panel">
+                <button class="button game__button button" data-js-game-button>Spin</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

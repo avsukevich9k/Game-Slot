@@ -1,0 +1,9 @@
+@import 'normalize.css';
+@import 'fonts.css';
+@import 'variables.css';
+@import 'globals.css';
+@import 'helpers.css';
+
+@import 'reel.css';
+@import 'button.css';
+@import 'game.css';

@@ -1,0 +1,26 @@
+.reel {
+    position: relative;
+    width: 120px;
+    height: 190px;
+    overflow: hidden;
+        
+    &:not(:last-child){ 
+       border-right: var(--border);
+    }
+}
+
+.reel__strip {
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes spinning {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-2000px); }
+    75%  { transform: translateY(2000px); }
+    100% { transform: translateY(0); }
+}
+
+.reel.is-spinning .reel__strip {
+    animation: spinning 0.2s linear infinite;
+}
