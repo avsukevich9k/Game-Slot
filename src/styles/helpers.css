@@ -1,9 +1,15 @@
 .symbol {
-  width: 100px;
+  width: 115px;
   height: 190px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
+}
+
+@media (max-width: 390px){
+  .symbol {
+   width: 100px;
+  }
 }
 
 .winline {

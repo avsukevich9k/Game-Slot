@@ -1,12 +1,18 @@
 .reel {
     position: relative;
-    width: 105px;
+    width: 120px;
     height: 190px;
     overflow: hidden;
         
     &:not(:last-child){ 
        border-right: var(--border);
     }
+}
+
+@media (max-width: 390px){
+  .reel {
+   width: 105px;
+  }
 }
 
 .reel__strip {

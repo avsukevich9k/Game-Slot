@@ -28,12 +28,18 @@
 
 .game__screen {
     display: grid;
-    grid-template-columns: repeat(3, 105px);
+    grid-template-columns: repeat(3, 130px);
     gap: 5px;
     border-block: var(--border);
     justify-items: center;
     align-items: center;
     column-gap: 5px;
+}
+
+@media (max-width: 390px){
+  .game__screen {
+    grid-template-columns: repeat(3, 105px);
+  }
 }
 
 .game__panel {
