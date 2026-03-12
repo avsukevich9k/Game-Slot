@@ -28,7 +28,7 @@
 
 .game__screen {
     display: grid;
-    grid-template-columns: repeat(3, 130px);
+    grid-template-columns: repeat(3, 105px);
     gap: 5px;
     border-block: var(--border);
     justify-items: center;
